@@ -15,5 +15,22 @@ I'm an AP graduate student in Computer Science, with a special passion for clean
 * **API & Testing Tools:** Postman, Scalar, JUnit
 * **IDE & Environment:** IntelliJ IDEA, VS Code, Jetbrains Rider, Webstorm, Visual Studio
 
+---
+
+### 💼 Experience
+**Vindstød A/S** · *5 yrs 7 mos (2019–2025)*
+- **Student Worker (IT & Web):** Assisted the IT department with ad hoc tasks, website updates and extensions, and integrating new APIs—while continuing to support Customer Service with data quality checks.
+- **Customer Service & Tech Bridge:** Acted as the liaison between Customer Service and IT, handling troubleshooting, data integrity, consistency reviews against public systems, technical support for Key Accounts, and internal documentation.
+
+<!--
+### 💼 Background
+Previously spent **5.5+ years at Vindstød A/S** bridging Customer Service and IT—evolving from technical support and data integrity into a student role assisting with **API integrations**, website updates, and QA against public systems.
+-->
+
+<!--
+### 🚀 Projects
+Coming soon!
+-->
+
 ### 📬 Connect with me 
 [LinkedIn](www.linkedin.com/in/hellohauschildt) • [Email](mailto:m.hauschildt+github@outlook.dk)
